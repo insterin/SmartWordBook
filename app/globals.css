@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,body,#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-slate-900 dark:bg-slate-900 dark:text-slate-100;
+}
+
+/* App-specific tweaks */
+.container {
+  max-width: 64rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.card {
+  @apply bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg p-4 shadow-sm;
+}
+
+.muted { color: #64748b }
+
+.word-token { transition: background-color .15s ease; }
+.word-token:hover { background-color: rgba(14,165,233,0.08); }
+
+.prose-custom { line-height: 1.7; }
+

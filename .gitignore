@@ -1,0 +1,16 @@
+
+# Node modules and build artifacts
+node_modules/
+.next/
+
+# Env and local data
+.env
+.env.*
+.data/
+
+# Distribution
+SmartWordBook.zip
+
+# OS
+.DS_Store
+
